@@ -1,0 +1,14 @@
+{
+  "source_paths": {
+    "members": "data/raw/members.jsonl",
+    "providers": "data/raw/providers.jsonl",
+    "claims": "data/raw/claims.jsonl",
+    "pharmacy_claims": "data/raw/pharmacy_claims.jsonl",
+    "eligibility": "data/raw/eligibility.jsonl",
+    "authorizations": "data/raw/authorizations.jsonl",
+    "premium_billing": "data/raw/premium_billing.jsonl",
+    "claim_notes": "data/raw/claim_notes.jsonl"
+  },
+  "output_path": "data/processed",
+  "deduplicate": true
+}
